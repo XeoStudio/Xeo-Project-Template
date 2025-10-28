@@ -1,0 +1,20 @@
+{
+  "name": "my-test-api",
+  "version": "1.0.0",
+  "description": "A basic Node.js API project created by Xeo-Project-Template",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "xeo",
+    "template",
+    "node",
+    "express"
+  ],
+  "author": "xeo studio",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
